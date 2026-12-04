@@ -1,2 +1,3 @@
 notebooks/02-kl-deduplicate_active_iso_queue.ipynb
 notebooks/12-tpb-revisit_co2_estimates.ipynb
+notebooks/data_updates/interconnection_fyi/interconnection-fyi-update.ipynb
